@@ -1,5 +1,5 @@
 <h1>DERL DY EC RC SN CY PY IY LY WY v1.0</h1>
-<p>Copyright (c) ya_Bob_Jonez (Стецюк Михайло) All rights reserved.</p>
+<p>Copyright 2021 (c) ya_Bob_Jonez (Стецюк Михайло) All rights reserved.</p>
 <h3>Terms:</h3>
 <ul>
 <li>"This license", "The license" refers to DERL DY EC RC SN CY PY IY LY WY v1.0</li>
